@@ -1,0 +1,6 @@
+word stats:value
+line count:0
+total word count:0
+distinct word count:0
+
+distinct words:frequency

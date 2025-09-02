@@ -1,0 +1,24 @@
+Name,Score,Letter Grade
+Costa,45.10,F
+Giblett,59.10,D
+Smith,60.10,C
+Hatch,66.50,C
+Sun,67.70,C
+Allison,67.70,C
+Dabu,74.40,B
+Myrie,76.70,B
+Koreck,77.40,B
+Eccles,77.80,B
+Pereira,80.30,B
+Chabot,80.40,B
+Peters,82.30,B
+Suglio,85.70,A
+He,85.70,A
+Ali,88.00,A
+Parr,92.50,A
+Bodnar,93.60,A
+Lamont,98.10,A
+Wang,98.10,A
+
+Mean: 77.86
+Median: 79.05

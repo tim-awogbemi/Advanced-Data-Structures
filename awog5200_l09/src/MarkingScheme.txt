@@ -1,0 +1,146 @@
+Marking Scheme for: 202301_CP264_Lab0_Hashing_Heap (Total: 10 Marks)
+==================================================  ===============
+
+- Code for "insert_hash_table" function.... = 6
+     
+- Code for "search_hash_table" function.... = 4
+  [Must use hashing algorithm]
+
+
+                                             ---
+                                      Total  10
+                                        
+Penalties:
+=========
+- Hard-coding                                 = -1
+- Use of Break, Continue, Go To               = -1 (NOTE: Break allowed in "Switch" statement.)
+  (i.e. Spaghetti code)
+- Convoluted logic                            = -1
+- Multiple "return" from main/subprogram      = -1
+- ALL local subprogram variables MUST be
+  declared at the beginning of the subprogram = -1  (Only exception: "for (int i=0; ...)"
+  (not dispersed throughout subprogram body)
+- Project builds/compiles with WARNINGS!      = -1
+
+- NOTE:
+  ====
+    Your project MUST Build/Compile clean and MUST Execute, otherwise a mark of ZERO is given for the lab.
+
+=====================================================================================================
+=====================================================================================================
+
+Sample Output
+=============
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+2
+::: [2] ==> Display:
+
+Contents of Hash Table:
+====================== 
+Index/Slot   Key/Value 
+==========   ========= 
+         0       empty
+         1       empty
+         2       empty
+         3       empty
+         4       empty
+         5       empty
+         6       empty
+         7       empty
+         8       empty
+         9       empty
+
+
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+1
+::: [1] ==> Insert:
+Enter an integer key/value to insert into Hash table: 
+111
+
+Slot  Collision?  Value Inserted
+====  ==========  ==============
+   1      no                 111
+
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+1
+::: [1] ==> Insert:
+Enter an integer key/value to insert into Hash table: 
+112
+
+Slot  Collision?  Value Inserted
+====  ==========  ==============
+   2      no                 112
+
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+1
+::: [1] ==> Insert:
+Enter an integer key/value to insert into Hash table: 
+57
+
+Slot  Collision?  Value Inserted
+====  ==========  ==============
+   7      no                  57
+
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+1
+::: [1] ==> Insert:
+Enter an integer key/value to insert into Hash table: 
+66
+
+Slot  Collision?  Value Inserted
+====  ==========  ==============
+   6      no                  66
+
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+1
+::: [1] ==> Insert:
+Enter an integer key/value to insert into Hash table: 
+71
+
+Slot  Collision?  Value Inserted
+====  ==========  ==============
+   1      Yes
+   2      Yes
+   3      no                  71
+
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+2
+::: [2] ==> Display:
+
+Contents of Hash Table:
+====================== 
+Index/Slot   Key/Value 
+==========   ========= 
+         0       empty
+         1         111
+         2         112
+         3          71
+         4       empty
+         5       empty
+         6          66
+         7          57
+         8       empty
+         9       empty
+
+
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+3
+::: [3] ==> Search:
+
+Enter integer key/value to search:
+44
+Key/Value [44] is not found!
+
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+3
+::: [3] ==> Search:
+
+Enter integer key/value to search:
+71
+Key/Value [71] is found at index/slot [3]
+
+Enter:: 1) Insert 	 2) Display 	 3) Search 	 4) Exit: 
+4
+::: [4] ==> Exit:
+
+::: Program Terminated...till next time.
